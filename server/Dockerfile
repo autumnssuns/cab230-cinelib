@@ -1,4 +1,4 @@
-FROM ubuntu:latest
+FROM ubuntu:22.04
 
 ENV NODE_ENV=production
 WORKDIR /usr/src/app
@@ -24,4 +24,4 @@ RUN chown -R root /usr/src/app
 USER root
 
 # Start the multi-service container
-CMD ./start.sh
+CMD ["sh", "./start.sh"]

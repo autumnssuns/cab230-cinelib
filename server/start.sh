@@ -1,3 +1,5 @@
+#!/bin/sh
+set -e
 # Start mysql server 
 service mysql start
 
